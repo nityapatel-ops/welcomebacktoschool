@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Welcome Back to School</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #f4f7fb;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #3b82f6, #22c55e);
+      color: white;
+      padding: 20px 30px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      background: #1f2937;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: #e5e7eb;
+      text-decoration: none;
+      font-size: 0.95rem;
+      padding: 6px 10px;
+      border-radius: 999px;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    nav a:hover {
+      background: #3b82f6;
+      color: white;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 20px auto 40px;
+      padding: 0 15px;
+    }
+
+    section {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    section h2 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+      color: #111827;
+    }
+
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .hero-text {
+      flex: 1 1 250px;
+    }
+
+    .hero-text h2 {
+      font-size: 1.6rem;
+    }
+
+    .hero-text p {
+      margin-top: 8px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #e0f2fe;
+      color: #0369a1;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .hero-image {
+      flex: 1 1 220px;
+      text-align: center;
+    }
+
+    .hero-image div {
+      width: 220px;
+      height: 140px;
+      margin: 0 auto;
+      border-radius: 16px;
+      background: repeating-linear-gradient(
+        -45deg,
+        #3b82f6,
+        #3b82f6 10px,
+        #22c55e 10px,
+        #22c55e 20px
+      );
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    ul {
+      margin-left: 18px;
+      margin-top: 8px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .tip-card {
+      background: #f9fafb;
+      border-radius: 10px;
+      padding: 12px;
+      border: 1px solid #e5e7eb;
+    }
+
+    .tip-card h3 {
+      font-size: 1rem;
+      margin-bottom: 6px;
+      color: #0f172a;
+    }
+
+    .tip-card p {
+      font-size: 0.9rem;
+    }
+
+    .footer-note {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #6b7280;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px 10px 25px;
+      font-size: 0.85rem;
+      color: #6b7280;
+    }
+
+    footer a {
+      color: #3b82f6;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome Back to School!</h1>
+    <p>New year. New notebooks. New chances to learn, grow, and have fun.</p>
+  </header>
+
+  <nav>
+    <a href="#about">About This Year</a>
+    <a href="#supplies">Supply Checklist</a>
+    <a href="#tips">Success Tips</a>
+    <a href="#schedule">Sample Schedule</a>
+  </nav>
+
+  <main>
+    <section id="about" class="hero">
+      <div class="hero-text">
+        <h2>Ready for a Fresh Start</h2>
+        <p>
+          Coming back to school is more than just new pencils and a backpack—it's a fresh start.
+          This year is a chance to try new things, make new friends, and build new skills.
+        </p>
+        <span class="hero-badge">Back‑to‑School 2026</span>
+      </div>
+      <div class="hero-image">
+        <div>Back to School</div>
+      </div>
+    </section>
+
+    <section id="supplies">
+      <h2>Basic Supply Checklist</h2>
+      <p>Here are some common items that help you feel prepared on day one:</p>
+      <ul>
+        <li>Backpack that fits your folders and laptop/tablet (if you use one)</li>
+        <li>Notebooks or binders for each subject</li>
+        <li>Pencils, pens, erasers, and highlighters</li>
+        <li>Folder for homework and important papers</li>
+        <li>Water bottle and lunchbox or snack container</li>
+        <li>Headphones (if your school uses devices in class)</li>
+        <li>Any special items your teacher or school requested</li>
+      </ul>
+    </section>
+
+    <section id="tips">
+      <h2>Tips for a Great School Year</h2>
+      <p>Small habits can make a big difference. Try some of these ideas:</p>
+
+      <div class="tips-grid">
+        <div class="tip-card">
+          <h3>1. Get Organized Early</h3>
+          <p>
+            Label your notebooks and folders by subject. Keep one spot in your backpack
+            just for homework so you always know where it is.
+          </p>
+        </div>
+        <div class="tip-card">
+          <h3>2. Create a Simple Routine</h3>
+          <p>
+            Pick a regular time for homework, a time to relax, and a bedtime that lets you
+            get enough sleep for the next day.
+          </p>
+        </div>
+        <div class="tip-card">
+          <h3>3. Ask Questions</h3>
+          <p>
+            If you’re confused, raise your hand or talk to your teacher after class.
+            Questions show you’re thinking and trying.
+          </p>
+        </div>
+        <div class="tip-card">
+          <h3>4. Be Kind</h3>
+          <p>
+            Smile at classmates, include others in games or group work, and listen when
+            people talk. A kind classroom feels better for everyone.
+          </p>
+        </div>
+      </div>
+
+      <p class="footer-note">
+        Remember: you don’t have to be perfect—just keep trying and keep learning.
+      </p>
+    </section>
+
+    <section id="schedule">
+      <h2>Sample School Day Schedule</h2>
+      <p>This is just an example. Your real schedule will depend on your school:</p>
+      <ul>
+        <li><strong>8:15 – 8:30</strong> &mdash; Arrival, morning routine, announcements</li>
+        <li><strong>8:30 – 9:30</strong> &mdash; Math</li>
+        <li><strong>9:30 – 10:15</strong> &mdash; Reading / Language Arts</li>
+        <li><strong>10:15 – 10:30</strong> &mdash; Snack / Break</li>
+        <li><strong>10:30 – 11:30</strong> &mdash; Science or Social Studies</li>
+        <li><strong>11:30 – 12:00</strong> &mdash; Specials (Art, Music, PE, etc.)</li>
+        <li><strong>12:00 – 12:30</strong> &mdash; Lunch</li>
+        <li><strong>12:30 – 1:30</strong> &mdash; Projects, group work, or STEM time</li>
+        <li><strong>1:30 – 2:15</strong> &mdash; Review, homework planning, pack up</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Made for a fresh start to the school year.  
+    You can edit this text to match your own class or school.
+  </footer>
+</body>
+</html>
